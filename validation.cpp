@@ -1,4 +1,5 @@
 #include "validation.h"
+#include <cctype>
 
 bool validDate(const std::string& date)
 {

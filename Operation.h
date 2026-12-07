@@ -1,11 +1,14 @@
 #pragma once
-#include<string>
+
+#include <string>
 
 struct Operation
 {
-    int id;
-    double amount;
+    int id = 0;
+    long long amount = 0;
     std::string category;
     std::string date;
-    bool income;
+    bool income = false;
+    std::string purchaseReason = "Не указана";
+    bool necessary = true;
 };

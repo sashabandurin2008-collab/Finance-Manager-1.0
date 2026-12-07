@@ -1,4 +1,11 @@
-﻿.vscode/
+﻿
+.vscode/
 *.exe
+*.o
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
 Data.txt
+FinanceManager_source.zip
 practica pet-project.cpp

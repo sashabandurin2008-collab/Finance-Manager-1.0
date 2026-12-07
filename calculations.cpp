@@ -1,13 +1,17 @@
 #include "calculations.h"
 
-double raschetBalansa(const std::vector<Operation>& operations) {
-    double balance = 0;
+long long raschetBalansa(const std::vector<Operation>& operations)
+{
+    long long balance = 0;
 
-    for (std::size_t i{}; i < operations.size(); i++) {
-        if (operations[i].income) {
+    for (std::size_t i{}; i < operations.size(); i++)
+    {
+        if (operations[i].income)
+        {
             balance += operations[i].amount;
         }
-        else {
+        else
+        {
             balance -= operations[i].amount;
         }
     }
@@ -15,11 +19,14 @@ double raschetBalansa(const std::vector<Operation>& operations) {
     return balance;
 }
 
-double raschetDohoda(const std::vector<Operation>& operations) {
-    double totalIncome = 0;
+long long raschetDohoda(const std::vector<Operation>& operations)
+{
+    long long totalIncome = 0;
 
-    for (std::size_t i{}; i < operations.size(); i++) {
-        if (operations[i].income) {
+    for (std::size_t i{}; i < operations.size(); i++)
+    {
+        if (operations[i].income)
+        {
             totalIncome += operations[i].amount;
         }
     }
@@ -27,11 +34,14 @@ double raschetDohoda(const std::vector<Operation>& operations) {
     return totalIncome;
 }
 
-int poluchitKolichestvoDohodnyhOperaciy(const std::vector<Operation>& operations) {
+int poluchitKolichestvoDohodnyhOperaciy(const std::vector<Operation>& operations)
+{
     int incomeCount = 0;
 
-    for (std::size_t i{}; i < operations.size(); i++) {
-        if (operations[i].income) {
+    for (std::size_t i{}; i < operations.size(); i++)
+    {
+        if (operations[i].income)
+        {
             incomeCount++;
         }
     }
@@ -39,11 +49,14 @@ int poluchitKolichestvoDohodnyhOperaciy(const std::vector<Operation>& operations
     return incomeCount;
 }
 
-double raschetRashod(const std::vector<Operation>& operations) {
-    double totalExpense = 0;
+long long raschetRashod(const std::vector<Operation>& operations)
+{
+    long long totalExpense = 0;
 
-    for (std::size_t i{}; i < operations.size(); i++) {
-        if (!operations[i].income) {
+    for (std::size_t i{}; i < operations.size(); i++)
+    {
+        if (!operations[i].income)
+        {
             totalExpense += operations[i].amount;
         }
     }
@@ -51,11 +64,14 @@ double raschetRashod(const std::vector<Operation>& operations) {
     return totalExpense;
 }
 
-int poluchitKolichestvoRashodnyhOperaciy(const std::vector<Operation>& operations) {
+int poluchitKolichestvoRashodnyhOperaciy(const std::vector<Operation>& operations)
+{
     int expenseCount = 0;
 
-    for (std::size_t i{}; i < operations.size(); i++) {
-        if (!operations[i].income) {
+    for (std::size_t i{}; i < operations.size(); i++)
+    {
+        if (!operations[i].income)
+        {
             expenseCount++;
         }
     }
